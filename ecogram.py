@@ -260,7 +260,7 @@ if __name__ == "__main__":
 
     typing_effect(" EchoGram - Intelligent Instagram Auto-Replier", delay=0.04, color='\033[95m')
     typing_effect("Developed by ", delay=0.05)
-    typing_effect("   DARKDEVIL", delay=0.08, color='\033[91m')
+    typing_effect("   NEURAL96 & D3V1L96", delay=0.08, color='\033[91m')
 
     show_motivation()
 
