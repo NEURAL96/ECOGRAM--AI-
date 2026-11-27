@@ -1,0 +1,8 @@
+.env
+instagram_session.json
+heart_instagram.log
+data/
+.deep-copilot/
+.vscode/
+__pycache__/
+*.py[cod]
